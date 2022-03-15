@@ -117,26 +117,33 @@ O usuário completa o cadastro no aplicativo, assim possui a disponibilidade do 
 4.2.1.    Usabilidade
 
 Descreva os requisitos não funcionais de Usabilidade.
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953105426667429948/unknown.png]]
 
 4.2.2.    Confiabilidade
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953105554329460766/unknown.png]]
 
 4.2.3.    Desempenho
 [[https://cdn.discordapp.com/attachments/942945314116083722/953105871565635674/unknown.png]]
 
 4.2.4.    Suportabilidade
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953106125237137519/unknown.png]]
 
 4.2.5.    Restrições de Design
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953106167909990400/unknown.png]]
 
 4.2.6.    Implementação
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953106228140191874/unknown.png]]
 
 4.2.7.    Interface
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953106397921415188/unknown.png]]
 
 4.2.8.    Físicos
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953106662787526676/unknown.png]]
 
