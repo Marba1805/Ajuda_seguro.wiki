@@ -92,5 +92,33 @@ O usuário completa o cadastro no aplicativo, assim possui a disponibilidade do 
 4.1.3.1    Caso de Uso Cadastro no Aplicativo
 
 [[https://cdn.discordapp.com/attachments/942945314116083722/953104089565237278/unknown.png]]
-
 [[https://cdn.discordapp.com/attachments/942945314116083722/953104209820147712/unknown.png]]
+
+4.1.3.2    Caso de Uso Busca Rede Credenciada
+
+[[https://cdn.discordapp.com/attachments/942945314116083722/953104435696005160/unknown.png]]
+[[https://cdn.discordapp.com/attachments/942945314116083722/953104564071043132/unknown.png]]
+
+4.1.3.3    Consultar histórico de exames:
+
+[[https://user-images.githubusercontent.com/54711944/158288748-b07424ee-652c-4481-8f97-f553ec885b52.png]]
+
+4.1.3.4    Caso de Uso Submeter exames para o plano de saúde
+
+[[https://cdn.discordapp.com/attachments/942945314116083722/953105074022940732/unknown.png]]
+
+4.1.4.    Prioridades dos Casos de Uso
+
+[[https://cdn.discordapp.com/attachments/942945314116083722/953105299487739945/unknown.png]]
+
+4.2.    Requisitos Não Funcionais
+
+
+4.2.1.    Usabilidade
+
+Descreva os requisitos não funcionais de Usabilidade.
+[[https://cdn.discordapp.com/attachments/942945314116083722/953105426667429948/unknown.png]]
+
+4.2.2.    Confiabilidade
+ [[https://cdn.discordapp.com/attachments/942945314116083722/953105554329460766/unknown.png]]
+
