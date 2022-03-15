@@ -125,6 +125,7 @@ Descreva os requisitos não funcionais de Usabilidade.
 [[https://cdn.discordapp.com/attachments/942945314116083722/953105554329460766/unknown.png]]
 
 4.2.3.    Desempenho
+
 [[https://cdn.discordapp.com/attachments/942945314116083722/953105871565635674/unknown.png]]
 
 4.2.4.    Suportabilidade
