@@ -69,5 +69,28 @@ O usuário completa o cadastro no aplicativo, assim possui a disponibilidade do 
 [[https://cdn.discordapp.com/attachments/942945314116083722/953103791941640192/unknown.png]]
 
 4.1.2.    Diagrama de Casos de Uso
-[[https://discord.com/channels/@me/942945314116083722/953103316810887198]]
 
+[[https://cdn.discordapp.com/attachments/942945314116083722/953103316538253382/unknown.png]]
+
+4.1.3.    Especificação dos Casos de Uso
+
+1.0 - Cadastrar-se no aplicativo: O Cliente deve cadastrar-se no aplicativo para fazer uso do serviço pela primeira vez.
+
+2.0 - Buscar por pronto socorro: Em uma situação de emergência, o usuário buscar pelos pronto socorros mais próximos.
+
+3.0 - Buscar por Profissional de Saúde: O Segurado que desejar marcar um atendimento, pode fazer isso escolhendo um Profissional de Saúde que através da função de busca.
+
+3-1 - Marcar exame ou atendimento: Escolhido o Profissional de Saúde e o serviço, o usuário deve escolher dentre os horários e datas disponíveis, que serão apresentadas pelo Sistema. Por último, o Segurado deve confirmar seu agendamento.
+
+4.0 - Submeter exames para o plano de saúde: O Profissional de Saúde, caso o Segurado seja um usuário registrado do aplicativo, deve submeter o exame via aplicativo.
+
+5.0 - Consultar histórico de exames: O Segurado pode consultar o histórico de seus exames através do aplicativo. Um Profissional de Saúde pode utilizar o aplicativo para obter essa informação sobre um Segurado específico.
+
+6.0 - Consultar prontuário médico: O Segurado pode consultar seu prontuário médico através do aplicativo. Um Profissional de Saúde pode utilizar o aplicativo para obter essa mesma informação sobre um Segurado específico
+
+
+4.1.3.1    Caso de Uso Cadastro no Aplicativo
+
+[[https://cdn.discordapp.com/attachments/942945314116083722/953104089565237278/unknown.png]]
+
+[[https://cdn.discordapp.com/attachments/942945314116083722/953104209820147712/unknown.png]]
